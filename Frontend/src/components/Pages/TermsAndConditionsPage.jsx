@@ -198,7 +198,7 @@ export default function TermsAndConditionsPage() {
 
             <div className="space-y-3 text-slate-700">
               <p><span className="font-semibold">Email:</span> info@gem-registration.org</p>
-              <p><span className="font-semibold">Mobile:</span> +91-9211037448</p>
+              <p><span className="font-semibold">Mobile:</span> +91-9315247392</p>
             </div>
           </section>
 

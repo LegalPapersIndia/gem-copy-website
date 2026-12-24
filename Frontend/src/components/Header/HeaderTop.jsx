@@ -2,7 +2,7 @@
 import { Link } from 'react-router-dom';
 import { FaEnvelope, FaPhoneAlt } from 'react-icons/fa';
 import Logo from "../../Asset/Logo.png";
-import Swach from "../../Asset/swach.png";
+// import Swach from "../../Asset/swach.png";
 
 const NOTICE_TEXT =
   "THIS IS A PRIVATE CONSULTANCY PORTAL FOR GeM REGISTRATION. PORTAL FEES ARE CONSULTANCY CHARGES AND NOT GOVERNMENT FEES. WE ARE NOT AFFILIATED WITH GeM / GOVERNMENT OF INDIA...";
@@ -29,11 +29,11 @@ export default function HeaderTop({ handleScroll }) {
               info@gem-registration.org
             </a>
             <a
-              href="tel:+919211037448"
+              href="tel:+919315247392"
               className="flex items-center gap-2 hover:text-white transition-colors"
             >
               <FaPhoneAlt className="text-orange-400 text-[12px]" />
-              +91-9211037448
+              +91-9315247392
             </a>
           </div>
 
@@ -102,13 +102,13 @@ export default function HeaderTop({ handleScroll }) {
             </Link>
 
             {/* Swachh Bharat - mobile par hidden */}
-            <div className="hidden md:block shrink-0">
+            {/* <div className="hidden md:block shrink-0">
               <img
                 src={Swach}
                 alt="Swachh Bharat"
                 className="h-14 lg:h-20 w-auto object-contain"
               />
-            </div>
+            </div> */}
           </div>
         </div>
       </div>

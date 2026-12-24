@@ -146,7 +146,7 @@ export default function AboutUsPage() {
           <div className="flex flex-col sm:flex-row gap-4 sm:gap-8 justify-center items-center max-w-xl mx-auto mb-8">
             <div className="flex items-center gap-3 text-slate-700">
               <FaPhoneAlt className="text-orange-600" />
-              <span className="font-medium">+91 9211037448</span>
+              <span className="font-medium">+91 9315247392</span>
             </div>
             <div className="flex items-center gap-3 text-slate-700">
               <FaEnvelope className="text-orange-600" />
